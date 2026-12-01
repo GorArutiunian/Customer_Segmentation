@@ -20,6 +20,8 @@ The steps to complete the task:
 4. decide whether you need to add more features or not. Justify your choice
 5. Interpret `summary statistics` table or any new object you'd like to add
 6. Name the clusters!
-7. Submit Jupyter Notebook file via email (khovhannisyan@aua.am)
+7. Create a repository
+8. Push the notebook file there
+9. Submit the URL file via email (khovhannisyan@aua.am)
 
 
